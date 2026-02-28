@@ -1,0 +1,13 @@
+a[href="http://google.com"]{
+    color: green;
+    
+}
+a[href ^= "https"]{
+    color: orange;
+}
+a[href $= "org"]{
+    color: rgb(117, 77, 1);
+    font: 20px;
+    border: 2px solid black;
+    text-decoration: none;
+}
